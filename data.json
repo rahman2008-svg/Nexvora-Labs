@@ -1,0 +1,60 @@
+{
+"company": {
+"name": "Nexvora Labs",
+"tagline": "Innovating Apps, Software & Digital Education for the Future",
+"about": "Nexvora Labs is a modern tech company founded by Prince AR Abdur Rahman. The company focuses on creating apps, software, AI tools, online courses, photo & media editing services, and digital solutions for businesses and individuals.",
+"mission": "To innovate in AI, app development, and digital education while providing globally useful software.",
+"vision": [
+"Build advanced AI applications",
+"Develop educational technology platforms",
+"Launch globally accessible apps",
+"Provide platforms for new programmers",
+"Innovate in digital media and software"
+],
+"founder": {
+"name": "Prince AR Abdur Rahman",
+"role": "Founder & Lead Developer",
+"bio": "Prince AR Abdur Rahman is a young innovator passionate about AI, programming, and software development. He leads Nexvora Labs in creating innovative apps, AI projects, and educational content."
+}
+},
+"contact": {
+"phone": ["01796951709","01832468503"],
+"whatsapp": "01707424006",
+"email": "prince.ar.abdur.rahman2008@gmail.com"
+},
+"social": {
+"facebook": "https://www.facebook.com/share/1DkeEU8Lpb/",
+"youtube": "https://youtube.com/@nexvoralabs?si=1pCsQGqMNKCZji5G",
+"telegram": "https://t.me/+d_cuB2og158zMzY1"
+},
+"services": [
+{"name":"Mobile App Development","description":"Android, Utility, Educational & Business Apps"},
+{"name":"Software Development","description":"Desktop software, automation tools, AI software"},
+{"name":"Online Courses","description":"Programming, AI, Digital skills"},
+{"name":"Media Services","description":"Photo editing, Video editing, Animation"},
+{"name":"Website Development","description":"Business, Portfolio, Landing pages, Web apps"}
+],
+"projects": [
+"AI Chatbot Project",
+"Smart Super App",
+"Wallpaper App",
+"Bangla Keyboard App",
+"Educational AI Assistant",
+"Telegram Bot Tools",
+"Mini Apps Platform"
+],
+"books": [
+"Beginner's Guide to App Development",
+"Learn AI & Chatbot Creation",
+"Termux Programming Guide",
+"Mobile Development Handbook"
+],
+"future_ideas": [
+"AI educational platforms",
+"Mobile app marketplace",
+"SaaS productivity tools",
+"Digital library",
+"AR/VR learning experiences",
+"Global developer community"
+]
+}
